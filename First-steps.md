@@ -70,4 +70,6 @@ In our case we have the raw files in the .jpg format, and four digits per chapte
 
 ![project-window-after-fixing](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/245dc7e6-af29-480b-ab05-f0cd0faa4a2c)
 
+And lo and behold: our project shows up properly.
+
 ![main-menu-after-fixing-project](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/b14faac7-ec28-43e8-933a-1c858da3fa0d)
