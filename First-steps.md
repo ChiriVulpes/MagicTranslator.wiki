@@ -78,15 +78,25 @@ And lo and behold: our project shows up properly.
 
 ## The extractor screen
 
-The page preview entry has a three possible modes:
+The page preview entry has a three possible modes, which are selectable with the dropdown at the upper right corner:
+
+![full-screen-of-translations-mode-select](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/c67bc19c-68ad-40ad-bb88-34bb3692ed4f)
 
 
+**"Translate" mode:** The raw page is displayed together with detailed information for each captured line of the text, including the glosses and the notes.
+
+![full-screen-of-translations-translate-mode](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/1128dac2-1f08-4890-8169-925c7425591b)
 
 
+**"Read" mode**: The raw page is displayed together with translated lines.
 
+![full-screen-of-translations-read-mode](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/a50c4bd3-072a-45a9-802c-69b091bd17f3)
 
+**"Translated" mode**: The translated page is displayed together with translated lines.
 
+![full-screen-of-translations-translated-mode](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/03f88b6c-4316-4319-8ed9-285d83632857)
 
+## Adding the capture
 
 Once you have a OCR tool configured under the App Settings, you can select a part of a page to attempt to OCR the bubble.
 
