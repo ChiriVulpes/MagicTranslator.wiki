@@ -12,3 +12,60 @@ Once you've added the project, you can select it and adapt it to the file struct
 Select the "Project settings" option.
 
 ![project-window](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/6c89b4d0-2a16-4472-ac2d-f463f15bb6fe)
+
+The default file structure assumes you have files in the following layout:
+
+```
+main directory
+|
+----vol01
+|   |
+|   ----ch001
+|   |   |
+|   |   ---- raw
+|   |        |
+|   |        ----000.png
+|   |        ----001.png
+|   |        ----002.png
+|   ----ch002
+|   |   |
+|   |   ---- raw
+|   |        |
+|   |        ----000.png
+|   |        ----001.png
+|   |        ----002.png
+|   ----ch003
+|   |   |
+|   |   ---- raw
+|   |        |
+|   |        ----000.png
+|   |        ----001.png
+|   |        ----002.png
+----vol02
+|   |
+|   ----ch004
+|   |   |
+|   |   ---- raw
+|   |        |
+|   |        ----000.png
+|   |        ----001.png
+|   |        ----002.png
+|   ----ch005
+|   |   |
+|   |   ---- raw
+|   |        |
+|   |        ----000.png
+|   |        ----001.png
+|   |        ----002.png
+|   ----ch006
+|   |   |
+|   |   ---- raw
+|   |        |
+|   |        ----000.png
+|   |        ----001.png
+|   |        ----002.png
+```
+
+In our case we have the raw files in the .jpg format, and four digits per chapter number, so after made the following changes
+
+![project-window-after-fixing](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/245dc7e6-af29-480b-ab05-f0cd0faa4a2c)
