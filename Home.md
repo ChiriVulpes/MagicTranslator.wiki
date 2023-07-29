@@ -1,0 +1,1 @@
+Magic Translator is a program that integrates OCR tools, and allows you to write down translations together with the notes associated with a given translation for documentation purposes.
