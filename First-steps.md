@@ -92,7 +92,7 @@ The page preview entry has a three possible modes, which are selectable with the
 
 ![full-screen-of-translations-read-mode](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/a50c4bd3-072a-45a9-802c-69b091bd17f3)
 
-**"Translated" mode**: The translated page is displayed together with translated lines.
+**"Translated" mode**: The translated page is displayed together with translated lines. The translated pages are located under the directory configured under the "Translated Pages" section in the Project Settings. You can either create a translated page by yourself following the name convention you've set up, or you can let the program use ImageMagick in order to create the translated page from a Photoshop PSD or GIMP XCF file from a page save you have in a directory located under the "Page Saves" directory.
 
 ![full-screen-of-translations-translated-mode](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/03f88b6c-4316-4319-8ed9-285d83632857)
 
