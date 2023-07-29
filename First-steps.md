@@ -1,3 +1,5 @@
+## Adding a new project
+
 The program starts up with this
 
 ![first-run](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/ef592944-4975-4c0e-a4ee-98234a943828)
@@ -73,6 +75,18 @@ In our case we have the raw files in the .jpg format, and four digits per chapte
 And lo and behold: our project shows up properly.
 
 ![main-menu-after-fixing-project](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/b14faac7-ec28-43e8-933a-1c858da3fa0d)
+
+## The extractor screen
+
+The page preview entry has a three possible modes:
+
+
+
+
+
+
+
+
 
 Once you have a OCR tool configured under the App Settings, you can select a part of a page to attempt to OCR the bubble.
 
