@@ -1,6 +1,6 @@
 Magic Translator is a program that integrates OCR tools, and allows you to write down translations together with the notes associated with a given translation for documentation purposes.
 
-It is recommended to install the external OCR tool and ImageMagick, and then set the path to the tools under App Settings.
+**Note**: It is recommended to install the external OCR tool and ImageMagick, and then set the path to the tools under App Settings.
 
 ![setting-window](https://github.com/ChiriVulpes/MagicTranslator/assets/3199994/0329989d-80cb-4cb3-8d86-4b03fa8e67d2)
 
